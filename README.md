@@ -28,6 +28,7 @@ Measurements of white dwarfs from public SDSS-V DR20 spectra (Astra 0.8.1), with
 | Hydrogen and helium line strengths that change between visits | [docs/line_variability.md](docs/line_variability.md) | `line_variability.csv`, `line_variability_3074374016095070464.csv`, `line_variability_screen.csv`, `line_variability_injection.csv`, `line_variability_dadb_controls.csv`, `line_variability_sameday_pairs.csv` | 1 |
 | Magnetic field strength changing between visits | [docs/field_variability.md](docs/field_variability.md) | `field_variability.csv`, `field_variability_visits.csv` | 2 |
 | Radial-velocity variable DA white dwarfs (double white dwarf candidates) | [docs/rv_variable_da.md](docs/rv_variable_da.md) | `rv_variable_da.csv`, `rv_variable_da_velocities.csv`, `rv_variable_da_injection.csv`, `rv_variable_da_null.csv`, `rv_variable_da_dr19_recovery.csv` | 4 |
+| Gaia DR4 astrometric orbit of a white dwarf with a massive dark companion | [docs/gaia_dr4_orbits.md](docs/gaia_dr4_orbits.md) | `gaia_dr4_orbits.csv` | 1 |
 | O I 7774 and 8446 emission | [docs/oxygen_emission.md](docs/oxygen_emission.md) | `oxygen_emission.csv`, `oxygen_emission_exposures.csv` | 1 |
 
 ## Objects
